@@ -1,0 +1,36 @@
+/* Orange: solved from another handle. Green: solved from the logged-in handle. */
+.cfst-badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: #b45309;
+  color: #fff;
+  font: bold 11px/1.4 verdana, arial, sans-serif;
+  white-space: nowrap;
+}
+.cfst-badge.cfst-mine {
+  background: #15803d;
+}
+
+.cfst-banner {
+  margin: 0 0 1em;
+  padding: 10px 14px;
+  border-left: 4px solid #b45309;
+  background: #fef3c7;
+  color: #451a03;
+  font: 14px/1.5 verdana, arial, sans-serif;
+}
+.cfst-banner.cfst-mine {
+  border-left-color: #15803d;
+  background: #dcfce7;
+  color: #052e16;
+}
+.cfst-banner a {
+  color: inherit !important;
+  text-decoration: underline;
+}
+
+.cfst-hide .cfst-row {
+  display: none;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CF Solved Tracker</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 270px; margin: 0; padding: 14px; font: 14px/1.45 system-ui, sans-serif; }
+  label.field { display: block; margin-bottom: 6px; font-weight: 600; }
+  textarea { width: 100%; box-sizing: border-box; font: 14px/1.5 monospace; padding: 6px 8px; resize: vertical; }
+  button { width: 100%; margin: 8px 0 12px; padding: 8px; font: inherit; font-weight: 600; cursor: pointer; }
+  ul { list-style: none; margin: 0 0 12px; padding: 0; }
+  li { padding: 3px 0; overflow-wrap: anywhere; }
+  .error { color: light-dark(#b91c1c, #fca5a5); }
+  .check { display: flex; gap: 8px; align-items: center; }
+</style>
+</head>
+<body>
+  <label class="field" for="handles">Codeforces handles, one per line</label>
+  <textarea id="handles" rows="3" spellcheck="false" autocapitalize="off"></textarea>
+  <button id="save">Save and sync</button>
+  <ul id="status" aria-live="polite"></ul>
+  <label class="check"><input type="checkbox" id="hide"> Hide solved problems in problemset</label>
+  <script src="sync.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

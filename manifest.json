@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "CF Solved Tracker",
+  "version": "1.0.0",
+  "description": "Marks Codeforces problems you have already solved from any of your handles.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.codeforces.com/*"
+  ],
+  "action": {
+    "default_title": "CF Solved Tracker",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.codeforces.com/*"
+      ],
+      "js": [
+        "sync.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cf-solved-tracker-7c41e9@codeforces-tools.local",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}
